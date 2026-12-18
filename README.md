@@ -2,6 +2,10 @@
 
 An AI-powered Sentiment Analysis Dashboard built using Python and Machine Learning to classify text reviews into Positive, Negative, and Neutral sentiments.
 
+## 📸 Project Preview
+
+![AI Sentiment Analysis Dashboard](screenshots/dashboard1.png,dashboard2.png,dashboard3.png)
+
 ## 🚀 Features
 
 - Analyze text reviews instantly.
