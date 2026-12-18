@@ -1,0 +1,13 @@
+review,sentiment
+"This product is amazing",positive
+"I love this application",positive
+"Excellent quality and service",positive
+"Very poor quality",negative
+"I am disappointed with this product",negative
+"The service was terrible",negative
+"The product arrived today",neutral
+"Package received yesterday",neutral
+"The item is available in three colors",neutral
+"I hate this product",negative
+"I dislike this application",negative
+"This product is awful",negative

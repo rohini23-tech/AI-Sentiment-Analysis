@@ -1,0 +1,13 @@
+review,sentiment,cleaned_review
+This product is amazing,positive,this product is amazing
+I love this application,positive,i love this application
+Excellent quality and service,positive,excellent quality and service
+Very poor quality,negative,very poor quality
+I am disappointed with this product,negative,i am disappointed with this product
+The service was terrible,negative,the service was terrible
+The product arrived today,neutral,the product arrived today
+Package received yesterday,neutral,package received yesterday
+The item is available in three colors,neutral,the item is available in three colors
+I hate this product,negative,i hate this product
+I dislike this application,negative,i dislike this application
+This product is awful,negative,this product is awful
